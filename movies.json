@@ -6,7 +6,8 @@
     "createdAt": "2026-11-26",
     "poster": "https://m.media-amazon.com/images/M/MV5BZDdhNTY3YTgtYmQwMC00MjM1LTgzYzMtMGM1N2E0NWM1NDlkXkEyXkFqcGc@._V1_UX500_.jpg",
     "tag": "Cuevana",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "1795746861798",
@@ -15,7 +16,8 @@
     "createdAt": "2026-11-26",
     "poster": "https://m.media-amazon.com/images/M/MV5BMzFiMWM4YjAtY2Y3Yi00MDIzLTk0N2MtYTAwNGM3ZmMwODhlXkEyXkFqcGc@._V1_UX500_.jpg",
     "tag": "Cuevana",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "1795746211760",
@@ -24,7 +26,8 @@
     "createdAt": "2026-11-26",
     "poster": "https://m.media-amazon.com/images/M/MV5BOWI1Mzg0OWUtNDYxYy00Mzk3LTgxMjMtYWYxZjJhMjI4NDcyXkEyXkFqcGc@._V1_UX500_.jpg",
     "tag": "Cuevana",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "1795745819482",
@@ -33,7 +36,8 @@
     "createdAt": "2026-11-26",
     "poster": "https://m.media-amazon.com/images/M/MV5BMjA1MTA4MzU4Ml5BMl5BanBnXkFtZTgwNjUxNjczODE@._V1_UX500_.jpg",
     "tag": "Cuevana",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "1795744831908",
@@ -42,7 +46,8 @@
     "createdAt": "2026-11-26",
     "poster": "https://m.media-amazon.com/images/M/MV5BNWFlNWM2Y2YtY2VhOC00MWFiLWExNWYtYWViYzJhMDQyMTJiXkEyXkFqcGc@._V1_UX500_.jpg",
     "tag": "Cuevana",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "1795744388646",
@@ -51,7 +56,8 @@
     "createdAt": "2026-11-26",
     "poster": "https://m.media-amazon.com/images/M/MV5BMjAyNjkyOTgzNF5BMl5BanBnXkFtZTgwMTk0MDc2MzE@._V1_UX500_.jpg",
     "tag": "Tokiovideo",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "0",
@@ -60,7 +66,13 @@
     "createdAt": "2026-11-23",
     "poster": "https://peliculas.lavanguardia.com/imagenes/w342/oBnc4NLaxZ8V94srsfgdyyDjts4.jpg",
     "tag": "ok.ru",
-    "savedSeconds": 6318
+    "savedSeconds": 6318,
+    "ratings": [
+      {
+        "user": "Jack",
+        "score": 9
+      }
+    ]
   },
   {
     "id": "1",
@@ -69,7 +81,8 @@
     "createdAt": "2026-11-23",
     "poster": "https://xl.movieposterdb.com/08_05/2000/216651/xl_216651_ebb0af43.jpg?v=2",
     "tag": "ok.ru",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "2",
@@ -78,7 +91,8 @@
     "createdAt": "2026-11-22",
     "poster": "https://xl.movieposterdb.com/21_10/2016/2567026/xl_2567026_56676909.jpg?v=2",
     "tag": "Streamwish",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "17",
@@ -87,7 +101,8 @@
     "createdAt": "2026-10-11",
     "poster": "https://xl.movieposterdb.com/13_07/2013/1670345/xl_1670345_f7e49472.jpg?v=2",
     "tag": "Streamwish",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "16",
@@ -96,7 +111,8 @@
     "createdAt": "2026-09-26",
     "poster": "https://xl.movieposterdb.com/26_03/0/37287335/xl_-movie-poster_3db06a10.jpg?v=2",
     "tag": "Streamwish",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "15",
@@ -105,7 +121,8 @@
     "createdAt": "2026-09-23",
     "poster": "https://xl.movieposterdb.com/20_01/2019/837563/xl_837563_980061d4.jpg?v=2",
     "tag": "Streamwish",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "13",
@@ -114,7 +131,8 @@
     "createdAt": "2026-09-13",
     "poster": "https://xl.movieposterdb.com/14_11/1985/89530/xl_89530_7b492feb.jpg?v=2",
     "tag": "Streamwish",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "14",
@@ -123,7 +141,8 @@
     "createdAt": "2026-09-13",
     "poster": "https://xl.movieposterdb.com/20_01/2018/4761916/xl_4761916_7646b03f.jpg?v=2",
     "tag": "Streamwish",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "10",
@@ -132,7 +151,8 @@
     "createdAt": "2026-08-01",
     "poster": "https://xl.movieposterdb.com/14_06/2014/2870612/xl_2870612_5122ce91.jpg?v=2",
     "tag": "ok.ru",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "11",
@@ -141,7 +161,8 @@
     "createdAt": "2026-08-01",
     "poster": "https://xl.movieposterdb.com/07_12/1998/120889/xl_120889_343e322d.jpg?v=2",
     "tag": "ok.ru",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "12",
@@ -150,7 +171,8 @@
     "createdAt": "2026-08-01",
     "poster": "https://xl.movieposterdb.com/08_06/2005/342258/xl_342258_6f1fd373.jpg?v=2",
     "tag": "ok.ru",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "9",
@@ -159,7 +181,8 @@
     "createdAt": "2026-07-29",
     "poster": "https://posters.movieposterdb.com/09_04/2001/263488/l_263488_de87f16c.jpg?v=2",
     "tag": "ok.ru",
-    "savedSeconds": 2753
+    "savedSeconds": 2753,
+    "ratings": []
   },
   {
     "id": "8",
@@ -168,7 +191,8 @@
     "createdAt": "2026-07-27",
     "poster": "https://xl.movieposterdb.com/21_07/2017/5638642/xl_5638642_94a807df.jpg?v=2",
     "tag": "Cuevana3i",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "6",
@@ -177,7 +201,8 @@
     "createdAt": "2026-07-25",
     "poster": "https://posters.movieposterdb.com/21_03/2017/1856101/l_1856101_c1ffda62.jpg?v=2",
     "tag": "Vimeos",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "7",
@@ -186,7 +211,8 @@
     "createdAt": "2026-07-25",
     "poster": "https://posters.movieposterdb.com/12_03/1997/119558/l_119558_beecc016.jpg?v=2",
     "tag": "Streamwish",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "3",
@@ -195,7 +221,8 @@
     "createdAt": "2026-07-24",
     "poster": "https://posters.movieposterdb.com/09_09/2005/330373/l_330373_a9bbae65.jpg?v=2",
     "tag": "Filelions",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "4",
@@ -204,7 +231,8 @@
     "createdAt": "2026-07-24",
     "poster": "https://posters.movieposterdb.com/21_02/2004/338526/l_338526_65d9cebc.jpg?v=2",
     "tag": "Dood",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   },
   {
     "id": "5",
@@ -213,6 +241,7 @@
     "createdAt": "2026-07-24",
     "poster": "https://xl.movieposterdb.com/14_06/2014/2870612/xl_2870612_5122ce91.jpg?v=2",
     "tag": "Dood",
-    "savedSeconds": 0
+    "savedSeconds": 0,
+    "ratings": []
   }
 ]
