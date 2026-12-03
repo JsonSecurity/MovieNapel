@@ -62,7 +62,12 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BNWFlNWM2Y2YtY2VhOC00MWFiLWExNWYtYWViYzJhMDQyMTJiXkEyXkFqcGc@._V1_UX500_.jpg",
     "tag": "Cuevana",
     "savedSeconds": 0,
-    "ratings": []
+    "ratings": [
+      {
+        "user": "Jack",
+        "score": 2
+      }
+    ]
   },
   {
     "id": "1795744388646",
