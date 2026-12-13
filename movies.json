@@ -37,7 +37,12 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BMTY4YWE0OGMtNjU0Yi00YzIwLTk3NTktM2ZiYWQwNjM4MmMxXkEyXkFqcGc@._V1_UX500_.jpg",
     "tag": "OK.ru",
     "savedSeconds": 0,
-    "ratings": []
+    "ratings": [
+      {
+        "user": "Mejoral",
+        "score": 8
+      }
+    ]
   },
   {
     "id": "1796735092174",
